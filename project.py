@@ -41,7 +41,7 @@ def generate_poster():
   print("Success! Now generating your poster...")
   
   clearscreen()
-  setup(1000, 500)
+  setup(750, 500)
   t = Turtle()
   t.speed(0)
   
